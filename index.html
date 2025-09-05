@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zxx">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>Accessible Design Co.</title>
+    <link rel="stylesheet" href="styles.css" >
+  </head>
+  <body>
+  <header>
+  <nav aria-label="Primary">
+    <ul id="nav" tabindex="0">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+      <section><h1>Accessible Design Co.</h1></section>
+      <main class="parent">
+      <section class="div1">
+        <h2 id="home" tabindex="0">Home</h2>
+       <img src="images/thumbs-up.jpg" alt="guy with thumbs up sign" width="500" height="333">
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque fugiat
+          esse ex, nihil, molestiae officia nemo voluptatem, sequi error odit
+          amet voluptatum! Voluptas eius accusantium dicta itaque hic nihil
+          quisquam. Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum
+          tempora labore saepe blanditiis, sapiente ex culpa sed vel
+          perspiciatis est illo veniam reiciendis, ratione voluptate?
+          Consequatur error at dolor autem.
+        </p>
+      </section>
+      <section class="div2">
+        <h2 id="about" tabindex="0">About Us</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, nam
+          quis. Deserunt consectetur quam nemo, quas ullam voluptates, sint
+          rerum labore culpa repellendus voluptatibus, dolore porro autem
+          adipisci illum odit!  Lorem ipsum dolor sit, amet
+          consectetur adipisicing elit. Vero neque mollitia quasi blanditiis
+          nostrum culpa et ex excepturi architecto ullam recusandae nihil,
+          pariatur quibusdam aut molestiae dolor placeat eius non. Vel
+          consequuntur odit possimus laboriosam debitis, assumenda, quam quo eum
+          impedit velit sint itaque veritatis quos eos quod dicta quibusdam
+          officia incidunt perspiciatis nisi voluptate voluptatibus. Lorem ipsum dolor sit, amet
+          consectetur adipisicing elit. Vero neque mollitia quasi blanditiis
+          nostrum culpa et ex excepturi architecto ullam recusandae nihil,
+          pariatur quibusdam aut molestiae dolor placeat eius non. Vel
+          consequuntur odit possimus laboriosam debitis, assumenda, quam quo eum
+          impedit velit sint itaque veritatis quos eos quod dicta quibusdam
+          officia incidunt perspiciatis nisi voluptate voluptatibus.
+        </p>
+      </section>
+      <section class="div3">
+        <h2 id="services" tabindex="0">Services</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa
+          nesciunt nisi maiores, similique assumenda quos dolore ut, aliquam ad
+          odit repellendus quibusdam, illum pariatur optio reiciendis numquam
+          tempora? Quasi, accusamus. Lorem, ipsum dolor sit amet consectetur
+          adipisicing elit. Laudantium hic optio eligendi, dolores odio incidunt
+          reiciendis vitae, voluptas temporibus est blanditiis atque, ducimus
+          aliquid ratione iusto nihil nulla animi nobis.
+        </p>
+      </section>
+      <section class="div4">
+        <h2 id="contact" tabindex="0">Contact Us!</h2>
+        <div>
+          <form aria-labelledby="contact-heading">
+  <h2 id="contact-heading">Contact Us</h2>
+
+  <div class="form-group">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required aria-required="true" aria-describedby="name-error">
+    <span id="name-error" class="error-message" role="alert"></span>
+  </div>
+
+  <div class="form-group">
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required aria-required="true" aria-describedby="email-error">
+    <span id="email-error" class="error-message" role="alert"></span>
+  </div>
+
+  <div class="form-group">
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" required aria-required="true" aria-describedby="message-error"></textarea>
+    <span id="message-error" class="error-message" role="alert"></span>
+  </div>
+
+  <button type="submit">Send Message</button>
+</form>
+        </div>
+      </section>
+    </main>
+    <footer id="footer">
+      <ul>
+        <li a href="#">Facebook</li>
+        <li a href="#">LinkedIn</li>
+        <lia href="#">Twitter</li>
+      </ul>
+    </footer>
+  </body>
+</html>
